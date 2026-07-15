@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>* { box-sizing: border-box; }</style>
+</helmet>
+
+<!-- HEADER -->
+<div style="position:absolute;left:80px;top:44px;width:1100px">
+  <div style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;color:#2A2520;line-height:1.1">Signatures — design system</div>
+  <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:15px;color:#6B6157;margin-top:8px">Monogramme Lettré · palette douce · les composants de base de la Maison.</div>
+</div>
+
+<!-- TYPOGRAPHIE -->
+<div style="position:absolute;left:80px;top:152px;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8A9676;white-space:nowrap">Typographie</div>
+<div style="position:absolute;left:80px;top:188px;width:640px;background:#FAF7F1;border-radius:3px;box-shadow:0 18px 44px -24px rgba(45,33,20,.35);padding:42px 44px">
+  <div style="display:flex;align-items:flex-end;gap:28px">
+    <div style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:104px;line-height:.85;color:#3A322B">Aa</div>
+    <div style="padding-bottom:8px">
+      <div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:#241F1A">Cormorant Garamond</div>
+      <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:13px;color:#9A8B73;margin-top:4px;letter-spacing:.04em">Titres &amp; voix · Regular · Medium · Italique</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:21px;color:#6B6157;margin-top:10px">Recevoir, c'est <span style="font-style:italic">un art</span>.</div>
+    </div>
+  </div>
+
+  <div style="height:1px;background:rgba(60,50,40,.1);margin:32px 0"></div>
+
+  <div style="display:flex;align-items:flex-end;gap:28px">
+    <div style="font-family:'Jost',sans-serif;font-weight:300;font-size:88px;line-height:.85;color:#3A322B">Aa</div>
+    <div style="padding-bottom:8px">
+      <div style="font-family:'Jost',sans-serif;font-weight:500;font-size:22px;color:#241F1A">Jost</div>
+      <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:13px;color:#9A8B73;margin-top:4px;letter-spacing:.04em">Texte &amp; libellés · Light · Regular · Medium</div>
+      <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:14px;color:#6B6157;margin-top:10px;line-height:1.5;max-width:300px">Le fonctionnel, lisible et discret, qui laisse parler la photographie.</div>
+    </div>
+  </div>
+
+  <div style="height:1px;background:rgba(60,50,40,.1);margin:32px 0 28px"></div>
+
+  <div style="display:flex;flex-direction:column;gap:18px">
+    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:74px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A9676;flex-shrink:0">Titre</span><span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:46px;color:#241F1A;line-height:1">Une maison, des adresses</span></div>
+    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:74px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A9676;flex-shrink:0">Section</span><span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:30px;color:#3A322B;line-height:1">Choisissez votre envie</span></div>
+    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:74px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A9676;flex-shrink:0">Corps</span><span style="font-family:'Jost',sans-serif;font-weight:400;font-size:15px;color:#544A40;line-height:1.5;max-width:380px">Chaque adresse est une expression différente d'une même exigence d'accueil.</span></div>
+    <div style="display:flex;align-items:baseline;gap:20px"><span style="width:74px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A9676;flex-shrink:0">Libellé</span><span style="font-family:'Jost',sans-serif;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#9A8B73">Provence · 2 voyageurs</span></div>
+  </div>
+</div>
+
+<!-- LOGO & ENDOSSEMENT -->
+<div style="position:absolute;left:760px;top:152px;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8A9676;white-space:nowrap">Logo &amp; signature d'endossement</div>
+<div style="position:absolute;left:760px;top:188px;width:520px;background:#FAF7F1;border-radius:3px;box-shadow:0 18px 44px -24px rgba(45,33,20,.35);padding:40px 44px">
+  <div style="display:flex;flex-direction:column;align-items:center;gap:18px;padding-bottom:30px;border-bottom:1px solid rgba(60,50,40,.1)">
+    <div style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:60px;letter-spacing:.08em;color:#3A322B;padding-left:.08em">S</div>
+    <div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:38px;color:#241F1A;line-height:1">Signatures</div>
+    <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#9A8B73">Maison d'adresses singulières</div>
+  </div>
+  <div style="font-family:'Jost',sans-serif;font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8A9676;margin:26px 0 16px">L'endossement sur chaque adresse</div>
+  <div style="display:flex;align-items:center;gap:14px">
+    <div style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;letter-spacing:.08em;color:#3A322B;padding-left:.08em">S</div>
+    <div style="width:1px;height:30px;background:rgba(60,50,40,.2)"></div>
+    <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6B5D4F">Osmose — une adresse Signatures</div>
+  </div>
+</div>
+
+<!-- BOUTONS & BADGES -->
+<div style="position:absolute;left:760px;top:560px;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8A9676;white-space:nowrap">Boutons &amp; badges</div>
+<div style="position:absolute;left:760px;top:596px;width:520px;background:#FAF7F1;border-radius:3px;box-shadow:0 18px 44px -24px rgba(45,33,20,.35);padding:40px 44px">
+  <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+    <div style="background:#5B664A;color:#F7F3EE;padding:15px 28px;font-family:'Jost',sans-serif;font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border-radius:2px">Réserver en direct</div>
+    <div style="border:1px solid #463C33;color:#463C33;padding:14px 27px;font-family:'Jost',sans-serif;font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border-radius:2px">Découvrir</div>
+    <div style="background:#C9A892;color:#3A322B;padding:15px 28px;font-family:'Jost',sans-serif;font-weight:400;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border-radius:2px">Le concierge</div>
+  </div>
+  <div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:#6B5D4F;margin-top:18px">Découvrir cette adresse →</div>
+
+  <div style="height:1px;background:rgba(60,50,40,.1);margin:28px 0"></div>
+
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+    <div style="display:flex;align-items:center;gap:7px;background:#EFE7DB;border-radius:999px;padding:7px 15px"><span style="width:7px;height:7px;border-radius:50%;background:#C9A892"></span><span style="font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:#6B5D4F">Coup de cœur</span></div>
+    <div style="background:#EFE7DB;border-radius:999px;padding:7px 15px;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;color:#6B5D4F">★ 4,9</div>
+    <div style="background:#463C33;color:#F2E9DD;border-radius:999px;padding:7px 15px;font-family:'Jost',sans-serif;font-weight:500;font-size:11px;letter-spacing:.1em;text-transform:uppercase">Nouveau</div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px">
+    <div style="border:1px solid rgba(60,50,40,.2);border-radius:999px;padding:7px 15px;font-family:'Jost',sans-serif;font-weight:400;font-size:12px;color:#6B5D4F">Spa privatif</div>
+    <div style="border:1px solid rgba(60,50,40,.2);border-radius:999px;padding:7px 15px;font-family:'Jost',sans-serif;font-weight:400;font-size:12px;color:#6B5D4F">Vue jardin</div>
+    <div style="border:1px solid rgba(60,50,40,.2);border-radius:999px;padding:7px 15px;font-family:'Jost',sans-serif;font-weight:400;font-size:12px;color:#6B5D4F">2–4 voyageurs</div>
+  </div>
+</div>
+
+<!-- CONCIERGE IA -->
+<div style="position:absolute;left:1320px;top:152px;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8A9676;white-space:nowrap">Le Concierge — pensé pour l'IA</div>
+<div style="position:absolute;left:1320px;top:188px;width:560px;background:#FAF7F1;border-radius:3px;box-shadow:0 18px 44px -24px rgba(45,33,20,.35);padding:40px 44px">
+  <div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:#3A322B;line-height:1.35">« Dites-nous qui vous êtes, nous avons un lieu pour vous. »</div>
+
+  <div style="display:flex;gap:14px;align-items:flex-start;margin-top:26px">
+    <div style="width:40px;height:40px;border:1px solid rgba(60,50,40,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:18px;letter-spacing:.06em;color:#3A322B;flex-shrink:0;padding-left:.06em">S</div>
+    <div style="background:#EFE7DB;border-radius:14px 14px 14px 4px;padding:14px 18px;font-family:'Jost',sans-serif;font-weight:400;font-size:14px;color:#544A40;line-height:1.45">Pour un week-end à deux en mars avec spa, je vous recommande <span style="color:#A4765F;font-weight:500">Osmose</span> en Provence.</div>
+  </div>
+
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;padding-left:54px">
+    <div style="border:1px solid rgba(60,50,40,.2);border-radius:999px;padding:6px 13px;font-family:'Jost',sans-serif;font-size:12px;color:#6B5D4F">Romantique</div>
+    <div style="border:1px solid rgba(60,50,40,.2);border-radius:999px;padding:6px 13px;font-family:'Jost',sans-serif;font-size:12px;color:#6B5D4F">En famille</div>
+    <div style="border:1px solid rgba(60,50,40,.2);border-radius:999px;padding:6px 13px;font-family:'Jost',sans-serif;font-size:12px;color:#6B5D4F">Bien-être</div>
+  </div>
+
+  <div style="display:flex;align-items:center;justify-content:space-between;background:#FFFFFF;border:1px solid rgba(60,50,40,.15);border-radius:999px;padding:13px 14px 13px 22px;margin-top:24px">
+    <span style="font-family:'Jost',sans-serif;font-weight:400;font-size:14px;color:#A89A86">Quelle parenthèse cherchez-vous ?</span>
+    <span style="width:36px;height:36px;border-radius:50%;background:#5B664A;color:#F7F3EE;display:flex;align-items:center;justify-content:center;font-size:15px">→</span>
+  </div>
+  <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:12px;color:#9A8B73;margin-top:16px;line-height:1.5">Présent dès aujourd'hui comme entrée discrète, prêt à accueillir recommandations, upsells et personnalisation du séjour.</div>
+</div>
+
+<!-- EXPÉRIENCES -->
+<div style="position:absolute;left:1320px;top:660px;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8A9676;white-space:nowrap">Entrer par l'envie</div>
+<div style="position:absolute;left:1320px;top:696px;width:560px;display:flex;flex-direction:column;gap:14px">
+  <div style="background:#FAF7F1;border-radius:3px;box-shadow:0 18px 44px -24px rgba(45,33,20,.35);padding:24px 28px;display:flex;align-items:center;justify-content:space-between">
+    <div><div style="font-family:'Cormorant Garamond',serif;font-size:26px;color:#241F1A;line-height:1">Séjour romantique</div><div style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.06em;color:#9A8B73;margin-top:4px">3 adresses</div></div>
+    <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:#A4765F">→</span>
+  </div>
+  <div style="background:#FAF7F1;border-radius:3px;box-shadow:0 18px 44px -24px rgba(45,33,20,.35);padding:24px 28px;display:flex;align-items:center;justify-content:space-between">
+    <div><div style="font-family:'Cormorant Garamond',serif;font-size:26px;color:#241F1A;line-height:1">Séjour en famille</div><div style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.06em;color:#9A8B73;margin-top:4px">2 adresses</div></div>
+    <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:#8A9374">→</span>
+  </div>
+  <div style="background:#FAF7F1;border-radius:3px;box-shadow:0 18px 44px -24px rgba(45,33,20,.35);padding:24px 28px;display:flex;align-items:center;justify-content:space-between">
+    <div><div style="font-family:'Cormorant Garamond',serif;font-size:26px;color:#241F1A;line-height:1">Week-end découverte</div><div style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.06em;color:#9A8B73;margin-top:4px">4 adresses</div></div>
+    <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:#8C9498">→</span>
+  </div>
+</div>
+
+<!-- CARTE ADRESSE — composant phare -->
+<div style="position:absolute;left:80px;top:1040px;font-family:'Jost',sans-serif;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8A9676;white-space:nowrap">Carte adresse — même charpente, une teinte par adresse</div>
+
+<div style="position:absolute;left:80px;top:1078px;width:1520px;display:flex;gap:40px">
+
+  <!-- OSMOSE -->
+  <div style="flex:1;background:#FAF7F1;border-radius:3px;box-shadow:0 22px 50px -26px rgba(45,33,20,.4);overflow:hidden">
+    <div style="position:relative;height:260px;background:repeating-linear-gradient(135deg,#E7DCC9 0 14px,#EFE7DB 14px 28px);display:flex;align-items:center;justify-content:center">
+      <div style="position:absolute;top:16px;left:16px;display:flex;align-items:center;gap:7px;background:rgba(250,247,241,.92);border-radius:999px;padding:6px 13px"><span style="width:7px;height:7px;border-radius:50%;background:#C49A86"></span><span style="font-family:'Jost',sans-serif;font-weight:500;font-size:11px;color:#6B5D4F">Coup de cœur</span></div>
+      <div style="position:absolute;top:16px;right:16px;background:rgba(250,247,241,.92);border-radius:999px;padding:6px 13px;font-family:'Jost',sans-serif;font-weight:500;font-size:11px;color:#6B5D4F">★ 4,9</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A8987E">PHOTO · OSMOSE</div>
+      <div style="position:absolute;bottom:0;left:0;right:0;height:4px;background:#C49A86"></div>
+    </div>
+    <div style="padding:26px 28px 28px">
+      <div style="font-family:'Jost',sans-serif;font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A4765F">Provence · 2 voyageurs</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;color:#241F1A;margin-top:8px;line-height:1">Osmose</div>
+      <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:13.5px;color:#6B6157;margin-top:8px;line-height:1.5">Suite romantique, spa privatif — une parenthèse à deux.</div>
+      <div style="height:1px;background:rgba(60,50,40,.1);margin:20px 0 16px"></div>
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:18px;letter-spacing:.06em;color:#3A322B;padding-left:.06em">S</span><span style="font-family:'Jost',sans-serif;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#A89A86">une adresse Signatures</span></div>
+        <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#A4765F">Découvrir →</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- LE MID -->
+  <div style="flex:1;background:#FAF7F1;border-radius:3px;box-shadow:0 22px 50px -26px rgba(45,33,20,.4);overflow:hidden">
+    <div style="position:relative;height:260px;background:repeating-linear-gradient(135deg,#E7DCC9 0 14px,#EFE7DB 14px 28px);display:flex;align-items:center;justify-content:center">
+      <div style="position:absolute;top:16px;right:16px;background:rgba(250,247,241,.92);border-radius:999px;padding:6px 13px;font-family:'Jost',sans-serif;font-weight:500;font-size:11px;color:#6B5D4F">★ 4,8</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A8987E">PHOTO · LE MID</div>
+      <div style="position:absolute;bottom:0;left:0;right:0;height:4px;background:#C0876A"></div>
+    </div>
+    <div style="padding:26px 28px 28px">
+      <div style="font-family:'Jost',sans-serif;font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A8745A">Centre-ville · 6 voyageurs</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;color:#241F1A;margin-top:8px;line-height:1">Le Mid</div>
+      <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:13.5px;color:#6B6157;margin-top:8px;line-height:1.5">Vaste &amp; lumineux — pensé pour les familles et les groupes.</div>
+      <div style="height:1px;background:rgba(60,50,40,.1);margin:20px 0 16px"></div>
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:18px;letter-spacing:.06em;color:#3A322B;padding-left:.06em">S</span><span style="font-family:'Jost',sans-serif;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#A89A86">une adresse Signatures</span></div>
+        <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#A8745A">Découvrir →</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- VAUBAN -->
+  <div style="flex:1;background:#FAF7F1;border-radius:3px;box-shadow:0 22px 50px -26px rgba(45,33,20,.4);overflow:hidden">
+    <div style="position:relative;height:260px;background:repeating-linear-gradient(135deg,#E7DCC9 0 14px,#EFE7DB 14px 28px);display:flex;align-items:center;justify-content:center">
+      <div style="position:absolute;top:16px;left:16px;background:#463C33;color:#F2E9DD;border-radius:999px;padding:6px 13px;font-family:'Jost',sans-serif;font-weight:500;font-size:11px;letter-spacing:.1em;text-transform:uppercase">Nouveau</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;color:#A8987E">PHOTO · VAUBAN</div>
+      <div style="position:absolute;bottom:0;left:0;right:0;height:4px;background:#A9AFAE"></div>
+    </div>
+    <div style="padding:26px 28px 28px">
+      <div style="font-family:'Jost',sans-serif;font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#7E8688">Cœur historique · 4 voyageurs</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;color:#241F1A;margin-top:8px;line-height:1">Vauban</div>
+      <div style="font-family:'Jost',sans-serif;font-weight:400;font-size:13.5px;color:#6B6157;margin-top:8px;line-height:1.5">Caractère architectural &amp; volumes premium pour les amateurs de pierre.</div>
+      <div style="height:1px;background:rgba(60,50,40,.1);margin:20px 0 16px"></div>
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:18px;letter-spacing:.06em;color:#3A322B;padding-left:.06em">S</span><span style="font-family:'Jost',sans-serif;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#A89A86">une adresse Signatures</span></div>
+        <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#7E8688">Découvrir →</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</x-dc>
+</body>
+</html>
